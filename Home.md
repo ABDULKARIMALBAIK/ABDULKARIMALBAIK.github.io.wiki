@@ -21,7 +21,7 @@ This Website has a lot of features like :
 - Support PWA
 - Confetti Effect and Amazing Snack Bar
 - Blurhash Effect
-- Bloc Effect and Animated Text
+- Blob Effect and Animated Text
 
 
 *I am looking for job , if you want any services , i am ready !!!!*
